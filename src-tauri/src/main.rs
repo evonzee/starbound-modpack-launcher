@@ -172,7 +172,7 @@ async fn check_integrity(window: AppHandle) {
                 .as_str(),
             );
             let filename = format!("{}.pak", modfile.name);
-            let url = format!("files/{}.pak", modfile.name);
+            let url = format!("/{}.pak", modfile.name);
             download_file_to_mods(&window, url.as_str(), filename.as_str())
                 .await
                 .unwrap();
